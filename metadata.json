@@ -1,0 +1,6 @@
+{
+  "name": "Quiz Duel",
+  "description": "A 2-player real-time quiz game where players compete head-to-head on challenging questions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
